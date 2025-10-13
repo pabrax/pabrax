@@ -51,4 +51,4 @@ Mi meta es desarrollar software que combine **tecnología, eficiencia y propósi
 [![Portafolio](https://img.shields.io/badge/Portafolio-000000?style=flat&logo=About.me&logoColor=white)](https://pabrax.github.io/portafolio/)  
 
 ---
-✨ _“El mejor código es aquel que logra resolver un problema real con la mayor elegancia posible.”_
+_“La elegancia del código está en su capacidad de aprender, adaptarse y evolucionar junto a nosotros.”_
