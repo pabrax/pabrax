@@ -1,7 +1,8 @@
 <!-- Header: capsule-render (https://github.com/kyechan99/capsule-render) -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7aa2f7,100:bb9af7&text=Pablo%20%C2%B7%20pabrax&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20%26%20Automation%20%C2%B7%20Backend%20%C2%B7%20Linux&descSize=18&descAlignY=60&animation=fadeIn" alt="Pablo · pabrax" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7aa2f7,100:bb9af7&text=Pablo%20-%20pabrax&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20and%20Automation%20-%20Backend%20-%20Linux&descSize=18&descAlignY=60" alt="Pablo - pabrax" width="100%"/>
+
 
 <!-- Typing effect: readme-typing-svg (https://github.com/DenverCoder1/readme-typing-svg) -->
 <a href="https://github.com/pabrax">
