@@ -72,7 +72,7 @@ pablo@arch ~ $ fetch
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pabrax-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/pabrax/)
-[![Portafolio](https://img.shields.io/badge/Portafolio-Vercel-1a1b26?style=for-the-badge&logo=vercel&logoColor=bb9af7)](https://portafolio-lovat-rho.vercel.app/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-pabrax-1a1b26?style=for-the-badge&logo=cloudflare&logoColor=bb9af7)](https://portafolio.pabrax.workers.dev/)
 
 <br/>
 
